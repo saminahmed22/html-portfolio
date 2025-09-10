@@ -391,7 +391,7 @@ body {
   display: grid;
   justify-content: center;
   grid-template-columns: repeat(auto-fit, 350px);
-  gap: 40px;
+  gap: 45px;
 
   margin-top: 50px;
 }
